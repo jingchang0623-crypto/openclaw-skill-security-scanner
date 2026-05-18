@@ -1,0 +1,43 @@
+{
+  "skill_path": ".",
+  "scan_time": "2026-05-19T06:01:24.474485",
+  "score": 20,
+  "total_issues": 4,
+  "issues_by_severity": {
+    "critical": 1,
+    "medium": 1,
+    "high": 2
+  },
+  "issues": [
+    {
+      "severity": "critical",
+      "type": "sensitive_api_key",
+      "message": "Found potential api_key in SKILL.md",
+      "evidence": "sk-1234567890abcdefghijklmnopqrstuvwxyz",
+      "line": 16
+    },
+    {
+      "severity": "medium",
+      "type": "suspicious_url",
+      "message": "Suspicious URL in SKILL.md: http://evil.com/script.sh",
+      "evidence": null,
+      "line": null
+    },
+    {
+      "severity": "high",
+      "type": "dangerous_command",
+      "message": "Dangerous command pattern detected: rm\\s+-rf\\s+/(?!\\S)",
+      "evidence": null,
+      "line": null
+    },
+    {
+      "severity": "high",
+      "type": "dangerous_command",
+      "message": "Dangerous command pattern detected: curl\\s+.*\\|\\s*(?:ba)?sh",
+      "evidence": null,
+      "line": null
+    }
+  ],
+  "passed": false,
+  "grade": "F (Critical)"
+}
